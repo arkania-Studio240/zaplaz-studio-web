@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zaplaz Studio | YouTube Thumbnail Design</title>
-<meta name="description" content="Zaplaz Studio designs professional YouTube thumbnails that help your videos stand out. $5 USD per thumbnail.">
+<title data-i18n="title">Zaplaz Studio | YouTube Thumbnail Design</title>
+<meta name="description" data-i18n-attr="content:desc" content="Zaplaz Studio designs professional YouTube thumbnails that help your videos stand out. $7 USD per thumbnail, 3 revisions included.">
 <meta name="theme-color" content="#07050c">
-<meta property="og:title" content="Zaplaz Studio | YouTube Thumbnail Design">
-<meta property="og:description" content="Professional YouTube thumbnails designed to make your content stand out.">
+<meta property="og:title" data-i18n-attr="content:title" content="Zaplaz Studio | YouTube Thumbnail Design">
+<meta property="og:description" data-i18n-attr="content:ogdesc" content="Professional YouTube thumbnails designed to make your content stand out.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="images/og.jpg">
 <link rel="preload" as="image" href="images/thumb-3.webp" type="image/webp">
@@ -15,24 +15,27 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="css/style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Zaplaz Studio","description":"YouTube thumbnail design","email":"vantacreativestudios1@gmail.com","offers":{"@type":"Offer","name":"YouTube Thumbnail Design","price":"5","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Zaplaz Studio","description":"YouTube thumbnail design","email":"vantacreativestudios1@gmail.com","offers":{"@type":"Offer","name":"YouTube Thumbnail Design","price":"7","priceCurrency":"USD"}}</script>
 </head>
 <body>
-<header class="nav">
-  <a href="#top" class="brand" aria-label="Zaplaz Studio, home"><img src="images/logo.png" alt="Zaplaz Studio logo" width="56" height="30"></a>
-  <nav aria-label="Main">
-    <a href="#work">Work</a><a href="#process">Process</a><a href="#sizetest">Size test</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact" class="pill">Contact</a>
+<div class="pre" id="pre" aria-hidden="true"><div class="pre-in"><img src="images/logo.png" alt="" width="240" height="128"><span class="pre-line"></span></div></div>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a href="#top" class="brand" aria-label="Zaplaz Studio, home" data-i18n-attr="aria-label:brandAria"><img src="images/logo.png" alt="Zaplaz Studio logo" data-i18n-attr="alt:logoAlt" width="56" height="30"></a>
+  <nav aria-label="Main" data-i18n-attr="aria-label:mainAria">
+    <a href="#work" data-i18n="navWork">Work</a><a href="#process" data-i18n="navProcess">Process</a><a href="#sizetest" data-i18n="navSize">Size test</a><a href="#about" data-i18n="navAbout">About</a><a href="#services" data-i18n="navServices">Services</a><a href="#contact" class="pill" data-i18n="navContact">Contact</a>
   </nav>
 </header>
 
 <main id="top">
 <section class="hero">
   <div class="hero-copy">
-    <img src="images/logo.png" alt="Zaplaz Studio" class="hero-logo" width="220" height="118">
-    <h1>THUMBNAILS THAT GET ATTENTION.</h1>
-    <p>Professional YouTube thumbnails designed to make your content stand out.</p>
-    <a href="#work" class="btn">Explore My Work</a>
+    <img src="images/logo.png" alt="Zaplaz Studio" data-i18n-attr="alt:heroLogoAlt" class="hero-logo" width="220" height="118">
+    <h1 data-i18n="h1">THUMBNAILS THAT GET ATTENTION.</h1>
+    <p data-i18n="heroP">Professional YouTube thumbnails designed to make your content stand out.</p>
+    <a href="#work" class="btn" data-i18n="heroBtn">Explore My Work</a>
   </div>
   <div class="collage" aria-hidden="true">
     <img src="images/thumb-3.webp" alt="" class="c1">
@@ -42,12 +45,12 @@
 </section>
 
 <section id="work" class="section">
-  <h2>Selected thumbnails</h2>
-  <div class="toggle" role="group" aria-label="View mode">
-    <button type="button" class="on" data-mode="" aria-pressed="true">Thumbnails</button>
-    <button type="button" data-mode="yt" aria-pressed="false">YouTube view</button>
+  <h2 data-i18n="workH">Selected thumbnails</h2>
+  <div class="toggle" role="group" aria-label="View mode" data-i18n-attr="aria-label:viewAria">
+    <button type="button" class="on" data-mode="" aria-pressed="true" data-i18n="tThumbs">Thumbnails</button>
+    <button type="button" data-mode="yt" aria-pressed="false" data-i18n="tYT">YouTube view</button>
   </div>
-  <p class="note" id="note" hidden>Sample titles, descriptions and durations to show how each thumbnail looks on YouTube.</p>
+  <p class="note" id="note" hidden data-i18n="note">Sample titles, descriptions and durations to show how each thumbnail looks on YouTube.</p>
   <div class="grid" id="grid">
     <article class="vid" data-title="Iron Man's Power Is INSANE (Marvel Gameplay)" data-desc="Testing every suit power in a full Marvel Iron Man run." data-time="14:32">
       <button class="card" data-i="0" aria-label="Enlarge: Iron Man's Power Is INSANE (Marvel Gameplay)"><img src="images/thumb-1.webp" alt="Thumbnail design: Iron Man firing a beam beside the Marvel Iron Man title" width="1920" height="1080" loading="lazy"><span class="dur">14:32</span></button>
@@ -77,67 +80,78 @@
 </section>
 
 <section id="process" class="section">
-  <h2>Before and after</h2>
-  <p class="lead">Every thumbnail starts as a rough sketch. Drag the slider to see how it turns into the final design.</p>
+  <h2 data-i18n="procH">Before and after</h2>
+  <p class="lead" data-i18n="procLead">Every thumbnail starts as a rough sketch. Drag the slider to see how it turns into the final design.</p>
   <div class="ba" id="ba">
-    <img id="baAfter" src="images/thumb-1.webp" alt="Final thumbnail" width="1920" height="1080">
-    <img id="baBefore" src="images/before-1.webp" alt="Original sketch" width="1280" height="720">
-    <span class="tag tb">Sketch</span><span class="tag ta">Final</span>
+    <img id="baAfter" src="images/thumb-1.webp" alt="Final thumbnail" data-i18n-attr="alt:finalAlt" width="1920" height="1080">
+    <img id="baBefore" src="images/before-1.webp" alt="Original sketch" data-i18n-attr="alt:sketchAlt" width="1280" height="720">
+    <span class="tag tb" data-i18n="tagSketch">Sketch</span><span class="tag ta" data-i18n="tagFinal">Final</span>
     <span class="bar" id="baBar"></span>
-    <input type="range" id="baRange" min="0" max="100" value="50" aria-label="Compare the sketch and the final thumbnail">
+    <input type="range" id="baRange" min="0" max="100" value="50" aria-label="Compare the sketch and the final thumbnail" data-i18n-attr="aria-label:rangeAria">
   </div>
-  <div class="tabs" role="group" aria-label="Choose a thumbnail"><button type="button" class="tab on" data-n="1" aria-pressed="true" aria-label="Iron Man"><img src="images/thumb-1.webp" alt="" width="160" height="90" loading="lazy"></button><button type="button" class="tab" data-n="2" aria-pressed="false" aria-label="Backrooms"><img src="images/thumb-2.webp" alt="" width="160" height="90" loading="lazy"></button><button type="button" class="tab" data-n="3" aria-pressed="false" aria-label="GTA VI"><img src="images/thumb-3.webp" alt="" width="160" height="90" loading="lazy"></button><button type="button" class="tab" data-n="4" aria-pressed="false" aria-label="Minecraft space"><img src="images/thumb-4.webp" alt="" width="160" height="90" loading="lazy"></button><button type="button" class="tab" data-n="5" aria-pressed="false" aria-label="ENOUGH"><img src="images/thumb-5.webp" alt="" width="160" height="90" loading="lazy"></button><button type="button" class="tab" data-n="6" aria-pressed="false" aria-label="Who You are?"><img src="images/thumb-6.webp" alt="" width="160" height="90" loading="lazy"></button></div>
+  <div class="tabs" role="group" aria-label="Choose a thumbnail" data-i18n-attr="aria-label:chooseAria"><button type="button" class="tab on" data-n="1" aria-pressed="true" aria-label="Iron Man"><img src="images/thumb-1.webp" alt="" width="160" height="90" loading="lazy"></button><button type="button" class="tab" data-n="2" aria-pressed="false" aria-label="Backrooms"><img src="images/thumb-2.webp" alt="" width="160" height="90" loading="lazy"></button><button type="button" class="tab" data-n="3" aria-pressed="false" aria-label="GTA VI"><img src="images/thumb-3.webp" alt="" width="160" height="90" loading="lazy"></button><button type="button" class="tab" data-n="4" aria-pressed="false" aria-label="Minecraft space"><img src="images/thumb-4.webp" alt="" width="160" height="90" loading="lazy"></button><button type="button" class="tab" data-n="5" aria-pressed="false" aria-label="ENOUGH"><img src="images/thumb-5.webp" alt="" width="160" height="90" loading="lazy"></button><button type="button" class="tab" data-n="6" aria-pressed="false" aria-label="Who You are?"><img src="images/thumb-6.webp" alt="" width="160" height="90" loading="lazy"></button></div>
 </section>
 
 <section id="sizetest" class="section">
-  <h2>Small-size test</h2>
-  <p class="lead">Most people see a thumbnail small, on a phone. Pick a design and check that it still reads at real YouTube sizes.</p>
+  <h2 data-i18n="sizeH">Small-size test</h2>
+  <p class="lead" data-i18n="sizeLead">Most people see a thumbnail small, on a phone. Pick a design and check that it still reads at real YouTube sizes.</p>
   <div class="st-controls">
-    <div class="tabs" id="stTabs" role="group" aria-label="Choose a thumbnail"></div>
+    <div class="tabs" id="stTabs" role="group" aria-label="Choose a thumbnail" data-i18n-attr="aria-label:chooseAria"></div>
     <div class="st-opts">
-      <div class="toggle" id="stTheme" role="group" aria-label="YouTube theme"><button type="button" class="on" data-t="dark" aria-pressed="true">Dark</button><button type="button" data-t="light" aria-pressed="false">Light</button></div>
-      <div class="toggle"><button type="button" id="stBlur" aria-pressed="false">Blur test</button></div>
+      <div class="toggle" id="stTheme" role="group" aria-label="YouTube theme" data-i18n-attr="aria-label:themeAria"><button type="button" class="on" data-t="dark" aria-pressed="true" data-i18n="dark">Dark</button><button type="button" data-t="light" aria-pressed="false" data-i18n="light">Light</button></div>
+      <div class="toggle"><button type="button" id="stBlur" aria-pressed="false" data-i18n="blur">Blur test</button></div>
     </div>
   </div>
   <div class="yt-panel" id="stPanel" data-theme="dark">
     <div class="st-col">
-      <p class="st-cap">Home feed, about 360 px wide</p>
+      <p class="st-cap" data-i18n="capHome">Home feed, about 360 px wide</p>
       <div class="ft"><div class="th"><img class="st-img" alt="" width="1280" height="720"><span class="dur"></span></div>
-        <div class="row"><span class="av"></span><div><h4 class="st-t"></h4><p>Your channel</p></div></div></div>
+        <div class="row"><span class="av"></span><div><h4 class="st-t"></h4><p data-i18n="channel">Your channel</p></div></div></div>
     </div>
     <div class="st-col">
-      <p class="st-cap">Suggested videos, about 168 px wide</p>
-      <div class="sd"><div class="th"><img class="st-img" alt="" width="1280" height="720"><span class="dur"></span></div><div><h4 class="st-t"></h4><p>Your channel</p></div></div>
-      <p class="st-cap">Compact list, about 120 px wide</p>
-      <div class="sd sm"><div class="th"><img class="st-img" alt="" width="1280" height="720"><span class="dur"></span></div><div><h4 class="st-t"></h4><p>Your channel</p></div></div>
+      <p class="st-cap" data-i18n="capSug">Suggested videos, about 168 px wide</p>
+      <div class="sd"><div class="th"><img class="st-img" alt="" width="1280" height="720"><span class="dur"></span></div><div><h4 class="st-t"></h4><p data-i18n="channel">Your channel</p></div></div>
+      <p class="st-cap" data-i18n="capCompact">Compact list, about 120 px wide</p>
+      <div class="sd sm"><div class="th"><img class="st-img" alt="" width="1280" height="720"><span class="dur"></span></div><div><h4 class="st-t"></h4><p data-i18n="channel">Your channel</p></div></div>
     </div>
   </div>
-  <p class="note">Tip: if you can't read the main idea at the smallest size, or with the blur on, the design needs bigger shapes and less text.</p>
+  <p class="note" data-i18n="tip">Tip: if you can't read the main idea at the smallest size, or with the blur on, the design needs bigger shapes and less text.</p>
 </section>
 
 <section id="about" class="section split">
-  <h2>Behind the Designs</h2>
-  <p>I'm a young creative designer passionate about YouTube thumbnails, visual storytelling and digital creativity. I focus on creating eye-catching designs that help content creators present their videos professionally.</p>
+  <h2 data-i18n="aboutH">Behind the Designs</h2>
+  <p data-i18n="aboutP">I'm a young creative designer passionate about YouTube thumbnails, visual storytelling and digital creativity. I focus on creating eye-catching designs that help content creators present their videos professionally.</p>
 </section>
 
 <section id="services" class="section">
-  <h2>What I Offer</h2>
+  <h2 data-i18n="servH">What I Offer</h2>
   <div class="offer">
-    <div class="price"><strong>$5 USD</strong><span>per thumbnail</span></div>
+    <div class="price"><strong>$7 USD</strong><span data-i18n="priceSub">per thumbnail, 3 revisions included</span></div>
     <ul>
-      <li><b>YouTube Thumbnail Design</b>A thumbnail made for your video.</li>
-      <li><b>Custom designs</b>Based on your video and your idea.</li>
-      <li><b>Creative concepts</b>Visual composition that guides the eye.</li>
-      <li><b>Professional communication</b>Clear and friendly from brief to delivery.</li>
+      <li><b data-i18n="o1b">YouTube Thumbnail Design</b><span data-i18n="o1">A thumbnail made for your video.</span></li>
+      <li><b data-i18n="o2b">Custom designs</b><span data-i18n="o2">Based on your video and your idea.</span></li>
+      <li><b data-i18n="o3b">3 revisions included</b><span data-i18n="o3">Up to three rounds of changes on each thumbnail.</span></li>
+      <li><b data-i18n="o4b">Creative concepts</b><span data-i18n="o4">Visual composition that guides the eye.</span></li>
+      <li><b data-i18n="o5b">Professional communication</b><span data-i18n="o5">Clear and friendly from brief to delivery.</span></li>
     </ul>
+  </div>
+  <div class="cmp rv-wrap" id="cmp">
+    <h3 data-i18n="cmpH">How the price compares</h3>
+    <ul class="cmp-list">
+      <li class="you"><span class="lb">Zaplaz Studio</span><span class="tr"><i class="bar" style="--w:14%"></i></span><span class="vl">$7</span></li>
+      <li><span class="lb" data-i18n="cmpTyp">Typical starting prices</span><span class="tr"><i class="bar" style="--l:10%;--w:30%"></i></span><span class="vl" data-i18n="cmpTypV">$5 to $20</span></li>
+      <li><span class="lb" data-i18n="cmpAvg">Average price</span><span class="tr"><i class="bar" style="--w:36%"></i></span><span class="vl" data-i18n="cmpAvgV">about $18</span></li>
+      <li><span class="lb" data-i18n="cmpHigh">Higher-end orders</span><span class="tr"><i class="bar" style="--w:100%"></i></span><span class="vl" data-i18n="cmpHighV">$50 and up</span></li>
+    </ul>
+    <p class="src" data-i18n="cmpSrc">Price per YouTube thumbnail on Fiverr, from public listings checked in December 2026. Prices vary by designer, level and extras.</p>
   </div>
 </section>
 
 <section id="contact" class="section contact">
-  <h2>LET'S WORK TOGETHER</h2>
-  <p>Have a video that needs an eye-catching thumbnail? Let's create something great.</p>
+  <h2 data-i18n="contH">LET'S WORK TOGETHER</h2>
+  <p data-i18n="contP">Have a video that needs an eye-catching thumbnail? Let's create something great.</p>
   <a class="btn" href="mailto:vantacreativestudios1@gmail.com?subject=Thumbnail%20request">vantacreativestudios1@gmail.com</a>
-  <ul class="socials" id="socials" aria-label="Social media">
+  <ul class="socials" id="socials" aria-label="Social media" data-i18n-attr="aria-label:socialAria">
     <li><a href="https://www.tiktok.com/@zaplaz.studio" data-net="TikTok" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.2a3.8 3.8 0 1 1-3.8-3.8"/><path d="M14 3c.3 2.6 2 4.4 5 4.6"/></svg></a></li>
     <li><a href="https://www.instagram.com/zaplaz_studio" data-net="Instagram" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a></li>
     <li><a href="" data-net="YouTube" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg></a></li>
@@ -149,13 +163,14 @@
 
 <footer><img src="images/logo.png" alt="" width="40" height="21"> <span>© <span id="y">2026</span> Zaplaz Studio</span></footer>
 
-<dialog id="lb" aria-label="Enlarged thumbnail">
-  <button class="x" aria-label="Close">&times;</button>
-  <button class="nv prev" aria-label="Previous">&#8249;</button>
+<dialog id="lb" aria-label="Enlarged thumbnail" data-i18n-attr="aria-label:lbAria">
+  <button class="x" aria-label="Close" data-i18n-attr="aria-label:close">&times;</button>
+  <button class="nv prev" aria-label="Previous" data-i18n-attr="aria-label:prev">&#8249;</button>
   <div class="lbbox"><div class="lbwrap"><img id="lbimg" alt=""><span class="dur" id="lbdur"></span></div>
     <div class="lbmeta"><h3 id="lbt"></h3><p id="lbd"></p></div></div>
-  <button class="nv next" aria-label="Next">&#8250;</button>
+  <button class="nv next" aria-label="Next" data-i18n-attr="aria-label:next">&#8250;</button>
 </dialog>
+<script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
